@@ -1,0 +1,19 @@
+{
+  "name": "Fresh Market",
+  "short_name": "FreshMkt",
+  "description": "Shop locally grown produce, eggs, honey & more from your neighborhood vendors. Order ahead and pick up at your farmers market.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f9fafb",
+  "theme_color": "#b91c1c",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/jrt-logo.png",
+      "sizes": "any",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "categories": ["food", "shopping", "lifestyle"]
+}
